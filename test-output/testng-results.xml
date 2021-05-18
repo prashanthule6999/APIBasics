@@ -2,16 +2,16 @@
 <testng-results skipped="0" failed="0" ignored="0" total="1" passed="1">
   <reporter-output>
   </reporter-output>
-  <suite name="Default suite" duration-ms="16217" started-at="2020-11-26T11:16:43Z" finished-at="2020-11-26T11:17:00Z">
+  <suite name="Default suite" duration-ms="5938" started-at="2021-04-10T05:27:28Z" finished-at="2021-04-10T05:27:34Z">
     <groups>
     </groups>
-    <test name="Default test" duration-ms="16217" started-at="2020-11-26T11:16:43Z" finished-at="2020-11-26T11:17:00Z">
-      <class name="SpecBuilder.Google_API">
-        <test-method status="PASS" signature="basic()[pri:0, instance:SpecBuilder.Google_API@6a01e23]" name="basic" duration-ms="16160" started-at="2020-11-26T11:16:43Z" finished-at="2020-11-26T11:17:00Z">
+    <test name="Default test" duration-ms="5938" started-at="2021-04-10T05:27:28Z" finished-at="2021-04-10T05:27:34Z">
+      <class name="Book_API">
+        <test-method status="PASS" signature="bookValidation()[pri:0, instance:Book_API@64bfbc86]" name="bookValidation" duration-ms="5841" started-at="2021-04-10T05:27:28Z" finished-at="2021-04-10T05:27:34Z">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- basic -->
-      </class> <!-- SpecBuilder.Google_API -->
+        </test-method> <!-- bookValidation -->
+      </class> <!-- Book_API -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
